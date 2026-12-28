@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <StockPistol_Wire.label>권총용 철사 개머리판</StockPistol_Wire.label>
+  <StockPistol_Wire.description>가벼운 권총용 개머리판입니다.</StockPistol_Wire.description>
+
+  <StockPistol_Wood.label>권총용 목재 개머리판</StockPistol_Wood.label>
+  <StockPistol_Wood.description>튼튼한 권총용 목재 개머리판입니다.</StockPistol_Wood.description>
+
+  <Stock_FoldingLight.label>경량 접이식 개머리판</Stock_FoldingLight.label>
+  <Stock_FoldingLight.description>가볍고 부피가 작은 접이식 개머리판입니다.</Stock_FoldingLight.description>
+
+  <Stock_Wire.label>철사 개머리판</Stock_Wire.label>
+  <Stock_Wire.description>단순하고 가벼운 신축식 개머리판입니다.</Stock_Wire.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MW2_UseUBSG.label>산탄총 사용</MW2_UseUBSG.label>
+  <MW2_UseUBSG.description>총열 하부의 산탄총으로 산탄을 발사합니다.</MW2_UseUBSG.description>
+
+  <MW2_UseUBGL_Frag.label>유탄발사기 사용 (파편)</MW2_UseUBGL_Frag.label>
+  <MW2_UseUBGL_Frag.description>총열 하부의 유탄발사기로 파편 유탄을 발사합니다.</MW2_UseUBGL_Frag.description>
+
+  <MW2_UseUBGL_Smoke.label>유탄발사기 사용 (연막)</MW2_UseUBGL_Smoke.label>
+  <MW2_UseUBGL_Smoke.description>총열 하부의 유탄발사기로 연막 유탄을 발사합니다.</MW2_UseUBGL_Smoke.description>
+
+  <MW2_UseUBGL_EMP.label>유탄발사기 사용 (EMP)</MW2_UseUBGL_EMP.label>
+  <MW2_UseUBGL_EMP.description>총열 하부의 유탄발사기로 EMP 유탄을 발사합니다.</MW2_UseUBGL_EMP.description>
+
+  <MW2_UseUBSG_Mini.label>산탄총 사용</MW2_UseUBSG_Mini.label>
+  <MW2_UseUBSG_Mini.description>총열 하부의 산탄총으로 산탄을 발사합니다.</MW2_UseUBSG_Mini.description>
+</LanguageData>

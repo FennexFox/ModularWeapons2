@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MW2_HuntingRifle.label>모듈식 엽총</MW2_HuntingRifle.label>
+  <MW2_HuntingRifle.description>아주 오래된 방식의 볼트액션 소총입니다. 역사가 긴 만큼 개조 방법도 널리 알려져 있습니다.</MW2_HuntingRifle.description>
+  <MW2_HuntingRifle.tools.stock.label>개머리판</MW2_HuntingRifle.tools.stock.label>
+
+  <MW2Bullet_MHR_Lapua.label>매그넘 저격소총 탄환</MW2Bullet_MHR_Lapua.label>
+</LanguageData>

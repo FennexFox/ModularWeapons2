@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Sight_Sniper.label>저격용 조준경</Sight_Sniper.label>
+  <Sight_Sniper.description>장거리 저격을 위한 광학 조준경입니다.</Sight_Sniper.description>
+
+  <Sight_UltFCS.label>미래기술 사격통제장치</Sight_UltFCS.label>
+  <Sight_UltFCS.description>다양한 거리에 대응하는 사격통제장치(FCS)입니다. 목표의 위치와 탄도를 예측하여 사수를 최대한 보조합니다.</Sight_UltFCS.description>
+
+  <Sight_TubeReddot.label>튜브형 도트 사이트</Sight_TubeReddot.label>
+  <Sight_TubeReddot.description>근거리 조준을 위한 튜브형 반사식 조준기입니다.</Sight_TubeReddot.description>
+
+  <Sight_OpenReddot.label>개방형 도트 사이트</Sight_OpenReddot.label>
+  <Sight_OpenReddot.description>단순하고 시야가 넓은 반사식 조준기입니다.</Sight_OpenReddot.description>
+
+  <Sight_HoloReddot.label>홀로그램 도트 사이트</Sight_HoloReddot.label>
+  <Sight_HoloReddot.description>근거리에서 빠르게 조준할 수 있는 홀로그램 조준기입니다.</Sight_HoloReddot.description>
+
+  <Sight_ACOG.label>전투용 조준경</Sight_ACOG.label>
+  <Sight_ACOG.description>다양한 거리에 대응할 수 있는 광학 조준경입니다.</Sight_ACOG.description>
+
+  <Sight_OdysseyReflex.label>전술 도트 사이트</Sight_OdysseyReflex.label>
+  <Sight_OdysseyReflex.description>누군가가 직접 제작한 독특한 조준기입니다.</Sight_OdysseyReflex.description>
+
+  <Sight_OdysseyHolo.label>조준 보조기</Sight_OdysseyHolo.label>
+  <Sight_OdysseyHolo.description>목표 추적을 돕는 초보적인 조준 보조 컴퓨터입니다.</Sight_OdysseyHolo.description>
+
+  <Sight_MiniReddot.label>소형 도트 사이트</Sight_MiniReddot.label>
+  <Sight_MiniReddot.description>근거리에서 빠르게 조준할 수 있는 소형 반사식 조준기입니다.</Sight_MiniReddot.description>
+
+  <Sight_UltPS.label>미래기술 권총 조준경</Sight_UltPS.label>
+  <Sight_UltPS.description>권총에 장착할 수 있을 만큼 작은 1~8배율 가변 조준경입니다.</Sight_UltPS.description>
+</LanguageData>

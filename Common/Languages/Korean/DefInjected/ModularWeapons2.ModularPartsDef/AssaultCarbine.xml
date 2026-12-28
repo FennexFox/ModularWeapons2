@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Barrel_MAC_Carbine.label>카빈 총열</Barrel_MAC_Carbine.label>
+  <Barrel_MAC_Carbine.description>사방에 장착 레일이 있는 14.5인치 길이의 카빈용 총열입니다.</Barrel_MAC_Carbine.description>
+  <Barrel_MAC_Carbine.effects.additionalAdapters.0.effectsWhenEmpty.tools.barrel.label>총열</Barrel_MAC_Carbine.effects.additionalAdapters.0.effectsWhenEmpty.tools.barrel.label>
+
+  <Barrel_MAC_Full.label>고전적인 소총 총열</Barrel_MAC_Full.label>
+  <Barrel_MAC_Full.description>고전적인 20인치 길이의 돌격소총용 총열입니다.</Barrel_MAC_Full.description>
+  <Barrel_MAC_Full.effects.additionalAdapters.0.effectsWhenEmpty.tools.barrel.label>총열</Barrel_MAC_Full.effects.additionalAdapters.0.effectsWhenEmpty.tools.barrel.label>
+
+  <Barrel_MAC_Marksman.label>지정사수 총열</Barrel_MAC_Marksman.label>
+  <Barrel_MAC_Marksman.description>사방에 장착 레일이 있는 20인치 길이의 지정사수 소총용 총열입니다.</Barrel_MAC_Marksman.description>
+  <Barrel_MAC_Marksman.effects.additionalAdapters.0.effectsWhenEmpty.tools.barrel.label>총열</Barrel_MAC_Marksman.effects.additionalAdapters.0.effectsWhenEmpty.tools.barrel.label>
+
+  <Reargrip_MAC_Standard.label>표준 손잡이</Reargrip_MAC_Standard.label>
+  <Reargrip_MAC_Standard.description>흔히 쓰이는 돌격소총용 손잡이입니다.</Reargrip_MAC_Standard.description>
+
+  <Stock_MAC_Full.label>고정식 개머리판</Stock_MAC_Full.label>
+  <Stock_MAC_Full.description>튼튼한 돌격소총용 고정식 개머리판입니다.</Stock_MAC_Full.description>
+
+  <Stock_MAC_Retractable.label>신축식 개머리판</Stock_MAC_Retractable.label>
+  <Stock_MAC_Retractable.description>흔히 쓰이는 카빈용 신축식 개머리판입니다.</Stock_MAC_Retractable.description>
+
+  <Stock_MAC_Precision.label>정밀 개머리판</Stock_MAC_Precision.label>
+  <Stock_MAC_Precision.description>뺨 받침과 어깨 받침을 세밀하게 조절할 수 있는 정밀 사격용 개머리판입니다.</Stock_MAC_Precision.description>
+
+  <Stock_MAC_Odyssey.label>경량 신축식 개머리판</Stock_MAC_Odyssey.label>
+  <Stock_MAC_Odyssey.description>가벼운 카빈용 신축식 개머리판입니다.</Stock_MAC_Odyssey.description>
+
+  <Mag_MAC_Assault.label>표준 탄창</Mag_MAC_Assault.label>
+  <Mag_MAC_Assault.description>표준 돌격소총 탄약을 쓰는 표준 탄창입니다.</Mag_MAC_Assault.description>
+
+  <Mag_MAC_DMR.label>지정사수 소총 탄창</Mag_MAC_DMR.label>
+  <Mag_MAC_DMR.description>표준 탄창보다 큰 탄약을 쓰는 탄창입니다. 장거리 전투에 적합합니다.</Mag_MAC_DMR.description>
+
+  <Mag_MAC_SMG.label>권총탄 탄창</Mag_MAC_SMG.label>
+  <Mag_MAC_SMG.description>표준 탄창보다 작은 탄약을 쓰는 탄창입니다. 근접 전투에 적합합니다.</Mag_MAC_SMG.description>
+</LanguageData>

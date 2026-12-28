@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Muzzle_PistolSuppressor.label>권총 소음기</Muzzle_PistolSuppressor.label>
+  <Muzzle_PistolSuppressor.description>총성을 줄여 주는 총구 장치입니다.</Muzzle_PistolSuppressor.description>
+  <Muzzle_PistolSuppressor.effects.tools.barrel.label>총열</Muzzle_PistolSuppressor.effects.tools.barrel.label>
+
+  <Muzzle_PistolComp.label>권총 보정기</Muzzle_PistolComp.label>
+  <Muzzle_PistolComp.description>발사 가스의 일부를 다른 방향으로 내보내 반동을 줄이는 총구 장치입니다.</Muzzle_PistolComp.description>
+  <Muzzle_PistolComp.effects.tools.barrel.label>총열</Muzzle_PistolComp.effects.tools.barrel.label>
+
+  <Muzzle_SpikeBayonet.label>송곳형 총검</Muzzle_SpikeBayonet.label>
+  <Muzzle_SpikeBayonet.description>총구에 장착하는 근접전용 송곳입니다.</Muzzle_SpikeBayonet.description>
+  <Muzzle_SpikeBayonet.effects.tools.bayonet.label>총검</Muzzle_SpikeBayonet.effects.tools.bayonet.label>
+
+  <Muzzle_ARSuppressor.label>전술 소음기</Muzzle_ARSuppressor.label>
+  <Muzzle_ARSuppressor.description>총성을 줄여 주는 총구 장치입니다.</Muzzle_ARSuppressor.description>
+  <Muzzle_ARSuppressor.effects.tools.barrel.label>총열</Muzzle_ARSuppressor.effects.tools.barrel.label>
+
+  <Muzzle_ARMuzzleBreak.label>소총 제퇴기</Muzzle_ARMuzzleBreak.label>
+  <Muzzle_ARMuzzleBreak.description>발사 가스의 일부를 다른 방향으로 내보내 반동을 줄이는 경기 사격용 총구 장치입니다.</Muzzle_ARMuzzleBreak.description>
+  <Muzzle_ARMuzzleBreak.effects.tools.barrel.label>총열</Muzzle_ARMuzzleBreak.effects.tools.barrel.label>
+
+  <Muzzle_ARBayonet.label>총검</Muzzle_ARBayonet.label>
+  <Muzzle_ARBayonet.description>총구에 장착하는 근접전용 칼날입니다.</Muzzle_ARBayonet.description>
+  <Muzzle_ARBayonet.effects.tools.bayonet.label>총검</Muzzle_ARBayonet.effects.tools.bayonet.label>
+
+  <Muzzle_ShotgunSuppressor.label>산탄총 소음기</Muzzle_ShotgunSuppressor.label>
+  <Muzzle_ShotgunSuppressor.description>총성을 줄여 주는 총구 장치입니다.</Muzzle_ShotgunSuppressor.description>
+  <Muzzle_ShotgunSuppressor.effects.tools.barrel.label>총열</Muzzle_ShotgunSuppressor.effects.tools.barrel.label>
+
+  <Muzzle_ShotgunComp.label>산탄총 보정기</Muzzle_ShotgunComp.label>
+  <Muzzle_ShotgunComp.description>발사 가스의 일부를 다른 방향으로 내보내 반동을 줄이는 경기 사격용 총구 장치입니다.</Muzzle_ShotgunComp.description>
+  <Muzzle_ShotgunComp.effects.tools.barrel.label>총열</Muzzle_ShotgunComp.effects.tools.barrel.label>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FlashlightBlind.label>섬광</FlashlightBlind.label>
+  <FlashlightBlind.description>손전등 불빛에 눈이 부신 상태입니다. 시력이 떨어지지만 잠시 후 회복됩니다.</FlashlightBlind.description>
+  <FlashlightBlind.battleStateLabel>섬광</FlashlightBlind.battleStateLabel>
+  <FlashlightBlind.labelNoun>섬광</FlashlightBlind.labelNoun>
+  <FlashlightBlind.stages.flashUsedTo.label>적응됨</FlashlightBlind.stages.flashUsedTo.label>
+</LanguageData>
