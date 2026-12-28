@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MW2_Parts>부품</MW2_Parts>
+  <MW2_Paint>도색</MW2_Paint>
+  <MW2_Base>기본</MW2_Base>
+  <MW2_Empty>비어 있음</MW2_Empty>
+  <MW2_emptyDescription>이 부품을 제거합니다.</MW2_emptyDescription>
+  <MW2_DescMeleeTool>근접 공격: </MW2_DescMeleeTool>
+  <MW2_DescAbility>추가 능력: </MW2_DescAbility>
+  <MW2_ChangeCaliber>사용 탄환 변경: </MW2_ChangeCaliber>
+  <MW2_StatsReport_ByCustomParts>무기 개조</MW2_StatsReport_ByCustomParts>
+  <MW2_NoUBGL>장착된 부품 없음</MW2_NoUBGL>
+  <MW2_CustomizeWeapon>{0} 개조</MW2_CustomizeWeapon>
+  <MW2_lackResource>자원 부족</MW2_lackResource>
+  <MW2_CustomizeUnavailable>개조할 수 없는 무기입니다</MW2_CustomizeUnavailable>
+  <MW2_SpecialStatLabel>장착된 부품</MW2_SpecialStatLabel>
+  <MW2_SpecialStatDesc>이 아이템은 총기 작업대에서 개조할 수 있습니다. 현재 장착된 부품은 다음과 같습니다:</MW2_SpecialStatDesc>
+  <MW2_SpecialStatEmpty>(없음)</MW2_SpecialStatEmpty>
+  <MW_EmptyToDefault>비워 두면 기본 이름을 사용합니다</MW_EmptyToDefault>
+  <MW2_researchPrerequisites>필요한 연구: </MW2_researchPrerequisites>
+</LanguageData>

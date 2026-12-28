@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TacDevice_Side_LaserRed.label>레이저 조준기 - 적색</TacDevice_Side_LaserRed.label>
+  <TacDevice_Side_LaserRed.description>쉽게 조준할 수 있게 해 주는 적색 레이저 조준기입니다.</TacDevice_Side_LaserRed.description>
+  <TacDevice_Side_LaserRed.effects.tacDevice.descriptionString>목표에 레이저를 비추는 애니메이션이 있습니다.</TacDevice_Side_LaserRed.effects.tacDevice.descriptionString>
+
+  <TacDevice_Side_LaserGreen.label>레이저 조준기 - 녹색</TacDevice_Side_LaserGreen.label>
+  <TacDevice_Side_LaserGreen.description>쉽게 조준할 수 있게 해 주는 녹색 레이저 조준기입니다.</TacDevice_Side_LaserGreen.description>
+  <TacDevice_Side_LaserGreen.effects.tacDevice.descriptionString>목표에 레이저를 비추는 애니메이션이 있습니다.</TacDevice_Side_LaserGreen.effects.tacDevice.descriptionString>
+
+  <TacDevice_Side_Flashlight.label>손전등</TacDevice_Side_Flashlight.label>
+  <TacDevice_Side_Flashlight.description>밤이나 어두운 곳에서 쓰는 손전등입니다.</TacDevice_Side_Flashlight.description>
+  <TacDevice_Side_Flashlight.effects.tacDevice.descriptionString>손전등: 조준하는 동안 목표를 비추며, 목표가 가까우면 눈부시게 합니다.</TacDevice_Side_Flashlight.effects.tacDevice.descriptionString>
+
+  <TacDevice_Under_LaserRed.label>레이저 조준기 - 적색</TacDevice_Under_LaserRed.label>
+  <TacDevice_Under_LaserRed.description>쉽게 조준할 수 있게 해 주는 적색 레이저 조준기입니다.</TacDevice_Under_LaserRed.description>
+  <TacDevice_Under_LaserRed.effects.tacDevice.descriptionString>목표에 레이저를 비추는 애니메이션이 있습니다.</TacDevice_Under_LaserRed.effects.tacDevice.descriptionString>
+
+  <TacDevice_Under_LaserGreen.label>레이저 조준기 - 녹색</TacDevice_Under_LaserGreen.label>
+  <TacDevice_Under_LaserGreen.description>쉽게 조준할 수 있게 해 주는 녹색 레이저 조준기입니다.</TacDevice_Under_LaserGreen.description>
+  <TacDevice_Under_LaserGreen.effects.tacDevice.descriptionString>목표에 레이저를 비추는 애니메이션이 있습니다.</TacDevice_Under_LaserGreen.effects.tacDevice.descriptionString>
+
+  <TacDevice_Under_Flashlight.label>손전등</TacDevice_Under_Flashlight.label>
+  <TacDevice_Under_Flashlight.description>밤이나 어두운 곳에서 쓰는 손전등입니다.</TacDevice_Under_Flashlight.description>
+  <TacDevice_Under_Flashlight.effects.tacDevice.descriptionString>손전등: 조준하는 동안 목표를 비추며, 목표가 가까우면 눈부시게 합니다.</TacDevice_Under_Flashlight.effects.tacDevice.descriptionString>
+</LanguageData>

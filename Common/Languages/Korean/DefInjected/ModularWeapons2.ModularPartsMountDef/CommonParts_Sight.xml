@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MountSight_Long.label>조준기</MountSight_Long.label>
+  <MountSight_Long.emptyLabel>기계식 조준기</MountSight_Long.emptyLabel>
+
+  <MountSight_BoltAction.label>조준기</MountSight_BoltAction.label>
+  <MountSight_BoltAction.emptyLabel>기계식 조준기</MountSight_BoltAction.emptyLabel>
+
+  <MountSight_Mid.label>조준기</MountSight_Mid.label>
+  <MountSight_Mid.emptyLabel>기계식 조준기</MountSight_Mid.emptyLabel>
+
+  <MountSight_Short.label>조준기</MountSight_Short.label>
+  <MountSight_Short.emptyLabel>기계식 조준기</MountSight_Short.emptyLabel>
+
+  <MountSight_Micro.label>조준기</MountSight_Micro.label>
+  <MountSight_Micro.emptyLabel>기계식 조준기</MountSight_Micro.emptyLabel>
+</LanguageData>

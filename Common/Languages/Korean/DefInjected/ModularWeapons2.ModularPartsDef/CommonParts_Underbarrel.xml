@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Underbarrel_UBShotgun.label>총열 하부 산탄총</Underbarrel_UBShotgun.label>
+  <Underbarrel_UBShotgun.description>근접 전투용 펌프액션 산탄총입니다.</Underbarrel_UBShotgun.description>
+  <Underbarrel_UBShotgun.effects.ability.chargeNoun>산탄총 탄약</Underbarrel_UBShotgun.effects.ability.chargeNoun>
+  <Underbarrel_UBShotgun.effects.ability.cooldownGerund>재사용 대기 중</Underbarrel_UBShotgun.effects.ability.cooldownGerund>
+
+  <Underbarrel_UBGL_Frag.label>총열 하부 유탄발사기 (파편)</Underbarrel_UBGL_Frag.label>
+  <Underbarrel_UBGL_Frag.description>파편 유탄을 발사하는 유탄발사기입니다.</Underbarrel_UBGL_Frag.description>
+  <Underbarrel_UBGL_Frag.effects.ability.chargeNoun>유탄발사기 탄약</Underbarrel_UBGL_Frag.effects.ability.chargeNoun>
+  <Underbarrel_UBGL_Frag.effects.ability.cooldownGerund>재사용 대기 중</Underbarrel_UBGL_Frag.effects.ability.cooldownGerund>
+
+  <Underbarrel_UBGL_Smoke.label>총열 하부 유탄발사기 (연막)</Underbarrel_UBGL_Smoke.label>
+  <Underbarrel_UBGL_Smoke.description>연막 유탄을 장전한 유탄발사기입니다.</Underbarrel_UBGL_Smoke.description>
+  <Underbarrel_UBGL_Smoke.effects.ability.chargeNoun>유탄발사기 탄약</Underbarrel_UBGL_Smoke.effects.ability.chargeNoun>
+  <Underbarrel_UBGL_Smoke.effects.ability.cooldownGerund>재사용 대기 중</Underbarrel_UBGL_Smoke.effects.ability.cooldownGerund>
+
+  <Underbarrel_UBGL_EMP.label>총열 하부 유탄발사기 (EMP)</Underbarrel_UBGL_EMP.label>
+  <Underbarrel_UBGL_EMP.description>EMP 유탄을 장전한 유탄발사기입니다.</Underbarrel_UBGL_EMP.description>
+  <Underbarrel_UBGL_EMP.effects.ability.chargeNoun>유탄발사기 탄약</Underbarrel_UBGL_EMP.effects.ability.chargeNoun>
+  <Underbarrel_UBGL_EMP.effects.ability.cooldownGerund>재사용 대기 중</Underbarrel_UBGL_EMP.effects.ability.cooldownGerund>
+
+  <Underbarrel_Bipod.label>양각대</Underbarrel_Bipod.label>
+  <Underbarrel_Bipod.description>무기를 바닥에 받쳐 안정시키는 장치입니다.</Underbarrel_Bipod.description>
+
+  <Underbarrel_UBShotgun_Mini.label>밀리터 산탄총</Underbarrel_UBShotgun_Mini.label>
+  <Underbarrel_UBShotgun_Mini.description>소형 메카노이드에서 회수한 소형 산탄총입니다.</Underbarrel_UBShotgun_Mini.description>
+  <Underbarrel_UBShotgun_Mini.effects.ability.chargeNoun>소형 산탄총 탄약</Underbarrel_UBShotgun_Mini.effects.ability.chargeNoun>
+  <Underbarrel_UBShotgun_Mini.effects.ability.cooldownGerund>재사용 대기 중</Underbarrel_UBShotgun_Mini.effects.ability.cooldownGerund>
+
+  <Underbarrel_UBGLOdyssey.label>구형 총열 하부 유탄발사기</Underbarrel_UBGLOdyssey.label>
+  <Underbarrel_UBGLOdyssey.description>옛 형태의 유탄발사기입니다. 가볍지만 활용도가 떨어집니다.</Underbarrel_UBGLOdyssey.description>
+  <Underbarrel_UBGLOdyssey.effects.ability.chargeNoun>유탄발사기 탄약</Underbarrel_UBGLOdyssey.effects.ability.chargeNoun>
+  <Underbarrel_UBGLOdyssey.effects.ability.cooldownGerund>재사용 대기 중</Underbarrel_UBGLOdyssey.effects.ability.cooldownGerund>
+
+  <Underbarrel_AngleForegrip.label>경사 손잡이</Underbarrel_AngleForegrip.label>
+  <Underbarrel_AngleForegrip.description>조준을 안정시키는 경사진 앞손잡이입니다.</Underbarrel_AngleForegrip.description>
+
+  <Underbarrel_VertForegrip.label>수직 손잡이</Underbarrel_VertForegrip.label>
+  <Underbarrel_VertForegrip.description>반동을 쉽게 제어할 수 있게 해 주는 수직 앞손잡이입니다.</Underbarrel_VertForegrip.description>
+
+  <Underbarrel_OdysseyVFG.label>맞춤형 손잡이</Underbarrel_OdysseyVFG.label>
+  <Underbarrel_OdysseyVFG.description>반동을 더 잘 제어할 수 있는 독특한 맞춤형 손잡이입니다.</Underbarrel_OdysseyVFG.description>
+
+  <Underbarrel_UHcB.label>헬캣 연소기</Underbarrel_UHcB.label>
+  <Underbarrel_UHcB.description>압축된 생체강으로 화염을 내뿜는 연소 장치입니다.</Underbarrel_UHcB.description>
+  <Underbarrel_UHcB.effects.ability.chargeNoun>연소기 연료</Underbarrel_UHcB.effects.ability.chargeNoun>
+  <Underbarrel_UHcB.effects.ability.cooldownGerund>재사용 대기 중</Underbarrel_UHcB.effects.ability.cooldownGerund>
+</LanguageData>

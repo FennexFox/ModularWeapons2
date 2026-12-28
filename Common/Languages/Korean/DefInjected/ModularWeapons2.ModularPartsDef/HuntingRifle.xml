@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Reciever_MHR_Wooden.label>목재 개머리판</Reciever_MHR_Wooden.label>
+  <Reciever_MHR_Wooden.description>흔히 쓰이는 볼트액션 소총용 목재 개머리판입니다.</Reciever_MHR_Wooden.description>
+
+  <Reciever_MHR_Sawed.label>절단형 개머리판</Reciever_MHR_Sawed.label>
+  <Reciever_MHR_Sawed.description>휴대하기 쉽도록 잘라 낸 개머리판입니다.</Reciever_MHR_Sawed.description>
+
+  <Reciever_MHR_Sturdy.label>견고한 개머리판</Reciever_MHR_Sturdy.label>
+  <Reciever_MHR_Sturdy.description>정밀 저격소총용 안정적인 고정식 개머리판입니다.</Reciever_MHR_Sturdy.description>
+
+  <Reciever_MHR_Tactical.label>전술 총몸 프레임</Reciever_MHR_Tactical.label>
+  <Reciever_MHR_Tactical.description>개머리판, 손잡이, 총열 덮개를 교체할 수 있는 신뢰성 높은 총몸 프레임입니다.</Reciever_MHR_Tactical.description>
+
+  <Barrel_MHR_Long.label>긴 총열</Barrel_MHR_Long.label>
+  <Barrel_MHR_Long.description>장거리 저격에 적합한 두껍고 긴 총열입니다.</Barrel_MHR_Long.description>
+
+  <Barrel_MHR_Short.label>짧은 총열</Barrel_MHR_Short.label>
+  <Barrel_MHR_Short.description>휴대성과 정확도를 겸비한 볼트액션 소총용 짧은 총열입니다.</Barrel_MHR_Short.description>
+
+  <Barrel_MHR_Sawed.label>절단형 총열</Barrel_MHR_Sawed.label>
+  <Barrel_MHR_Sawed.description>휴대성을 극대화한 맞춤 제작 총열입니다.</Barrel_MHR_Sawed.description>
+
+  <Barrel_MHR_Silent.label>일체형 소음기</Barrel_MHR_Silent.label>
+  <Barrel_MHR_Silent.description>소음기가 고정되어 있어 소음을 최대한 줄이는 짧은 총열입니다.</Barrel_MHR_Silent.description>
+
+  <Mag_MHR_Standard.label>표준 탄창</Mag_MHR_Standard.label>
+  <Mag_MHR_Standard.description>변경계에서 가장 흔한 볼트액션 소총용 탄약입니다.</Mag_MHR_Standard.description>
+
+  <Mag_MHR_Pistol.label>권총탄 탄창</Mag_MHR_Pistol.label>
+  <Mag_MHR_Pistol.description>자동권총용 소형 탄약입니다. 아음속이라 소음이 적습니다.</Mag_MHR_Pistol.description>
+
+  <Mag_MHR_Sniper.label>저격소총 탄창</Mag_MHR_Sniper.label>
+  <Mag_MHR_Sniper.description>저격소총용 대구경 탄환입니다. 피해량과 관통력이 높습니다.</Mag_MHR_Sniper.description>
+
+  <Mag_MHR_Lapua.label>매그넘 탄창</Mag_MHR_Lapua.label>
+  <Mag_MHR_Lapua.description>정밀 저격소총용 대구경 탄환입니다. 피해량과 탄속을 극대화했습니다.</Mag_MHR_Lapua.description>
+</LanguageData>
